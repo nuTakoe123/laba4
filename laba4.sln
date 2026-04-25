@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Quest1", "Quest1\Quest1.csproj", "{39B9D4EA-1E5B-419B-8905-38386771B15E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Quest2", "Quest2\Quest2.csproj", "{29791560-E221-406E-BB24-367D5633B89F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Quest3", "Quest3\Quest3.csproj", "{48508385-CFFA-4FBC-B8B4-E83938AB0E47}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Quest4", "Quest4\Quest4.csproj", "{F7F466E3-984E-4DAB-8812-EADBBB1E27B2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{39B9D4EA-1E5B-419B-8905-38386771B15E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39B9D4EA-1E5B-419B-8905-38386771B15E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39B9D4EA-1E5B-419B-8905-38386771B15E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39B9D4EA-1E5B-419B-8905-38386771B15E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{29791560-E221-406E-BB24-367D5633B89F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29791560-E221-406E-BB24-367D5633B89F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29791560-E221-406E-BB24-367D5633B89F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29791560-E221-406E-BB24-367D5633B89F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{48508385-CFFA-4FBC-B8B4-E83938AB0E47}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{48508385-CFFA-4FBC-B8B4-E83938AB0E47}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{48508385-CFFA-4FBC-B8B4-E83938AB0E47}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{48508385-CFFA-4FBC-B8B4-E83938AB0E47}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F7F466E3-984E-4DAB-8812-EADBBB1E27B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7F466E3-984E-4DAB-8812-EADBBB1E27B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7F466E3-984E-4DAB-8812-EADBBB1E27B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7F466E3-984E-4DAB-8812-EADBBB1E27B2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

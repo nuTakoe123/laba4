@@ -1,0 +1,15 @@
+/Users/anonim./RiderProjects/Synergy/laba4/Quest1/bin/Debug/net10.0/Quest1
+/Users/anonim./RiderProjects/Synergy/laba4/Quest1/bin/Debug/net10.0/Quest1.deps.json
+/Users/anonim./RiderProjects/Synergy/laba4/Quest1/bin/Debug/net10.0/Quest1.runtimeconfig.json
+/Users/anonim./RiderProjects/Synergy/laba4/Quest1/bin/Debug/net10.0/Quest1.dll
+/Users/anonim./RiderProjects/Synergy/laba4/Quest1/bin/Debug/net10.0/Quest1.pdb
+/Users/anonim./RiderProjects/Synergy/laba4/Quest1/obj/Debug/net10.0/Quest1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anonim./RiderProjects/Synergy/laba4/Quest1/obj/Debug/net10.0/Quest1.AssemblyInfoInputs.cache
+/Users/anonim./RiderProjects/Synergy/laba4/Quest1/obj/Debug/net10.0/Quest1.AssemblyInfo.cs
+/Users/anonim./RiderProjects/Synergy/laba4/Quest1/obj/Debug/net10.0/Quest1.csproj.CoreCompileInputs.cache
+/Users/anonim./RiderProjects/Synergy/laba4/Quest1/obj/Debug/net10.0/Quest1.sourcelink.json
+/Users/anonim./RiderProjects/Synergy/laba4/Quest1/obj/Debug/net10.0/Quest1.dll
+/Users/anonim./RiderProjects/Synergy/laba4/Quest1/obj/Debug/net10.0/refint/Quest1.dll
+/Users/anonim./RiderProjects/Synergy/laba4/Quest1/obj/Debug/net10.0/Quest1.pdb
+/Users/anonim./RiderProjects/Synergy/laba4/Quest1/obj/Debug/net10.0/Quest1.genruntimeconfig.cache
+/Users/anonim./RiderProjects/Synergy/laba4/Quest1/obj/Debug/net10.0/ref/Quest1.dll
